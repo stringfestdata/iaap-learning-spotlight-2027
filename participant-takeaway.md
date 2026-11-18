@@ -1,5 +1,7 @@
 # Before you explain an increase
 
+[Download the two-page participant handout](deliverables/IAAP-Learning-Spotlight-2027-Participant-Handout.pdf). The PDF includes the worked case and space to apply the approach to your own report.
+
 Use three questions to make a workplace comparison more useful.
 
 ## Same period?

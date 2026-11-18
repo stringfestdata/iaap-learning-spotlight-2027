@@ -41,8 +41,11 @@ The proposed skill is narrower than the July Summit session. The Spotlight devel
 - [x] Fictional practice case and checked answers included.
 - [ ] George reviews and chooses the final wording and example.
 - [ ] Confirm the March 1 deadline, host handoff, platform details, participant resource format and any client template at the new-year check-in.
-- [ ] Decide whether the optional slides or a designed handout add value.
-- [ ] If selected, build and review those final assets.
+- [x] Build the requested 14-slide PowerPoint with presenter notes and timing.
+- [x] Build the requested two-page participant PDF, with practice and application space.
+- [x] Review rendered slides and PDF pages; check examples and file structure.
+- [x] Align the facilitator notes and repository links with the delivered assets.
+- [ ] Review the drafts with George and adapt to an IAAP template if supplied.
 - [ ] Rehearse to 30 minutes and test the table/demo display.
 - [ ] Submit final materials when George authorizes submission; working due date March 1.
 - [ ] Confirm receipt and arrange the technical check.

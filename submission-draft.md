@@ -24,6 +24,6 @@ George Mount is the founder of Stringfest Analytics, where he helps professional
 
 ## Materials and delivery
 
-The proposed teaching segment is 30 minutes within IAAP's 45-minute experience. The lesson can be delivered with a few readable slides or a prepared table; a live Excel demonstration is optional. The practical takeaway is included as editable text. IAAP manages the host introduction, registration, participant communications and recording.
+The proposed teaching segment is 30 minutes within IAAP's 45-minute experience. A 14-slide PowerPoint with presenter notes and a two-page participant PDF have been prepared for review; both are linked from the README. Slides contain the complete examples, and a live Excel demonstration is optional. The practical takeaway is also included as editable text. Allow five minutes for the host, eight for questions and two for the close. IAAP manages the host introduction, registration, participant communications and recording.
 
 Only a brief connection to the related Summit session is planned: "At Summit, we'll take this comparison habit further with a travel-spending example and a short leadership briefing." The Spotlight delivers a complete learning outcome on its own.
